@@ -78,7 +78,8 @@ JOIN local_data ON my_distributed_table.key = local_data.key
 
 当所有分布式表都在同一个节点上并且使用它们的分布列进行连接时，才支持复杂连接。
 
-解决方案参考 https://www.modb.pro/db/615963、https://www.modb.pro/db/616553
+解决方案参考 https://www.modb.pro/db/615963
+            https://www.modb.pro/db/616553
 
 ### 9. 分布式事务并行报错
 
@@ -131,5 +132,6 @@ lt_ctl -D /data/lightdb_data reload即可，不用重启实例
 
 ### 16. ERROR: direct joins between distributed and local tables are not supported
 
-解决方案参考 https://www.modb.pro/db/615781、https://www.modb.pro/db/616803
+解决方案参考 https://www.modb.pro/db/615781
+            https://www.modb.pro/db/616803
 
