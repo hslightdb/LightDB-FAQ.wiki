@@ -118,19 +118,11 @@ lt_ctl -D /data/lightdb_data reload即可，不用重启实例
 
 解决方案参考 https://www.modb.pro/db/615978
 
-### 13. HINT: Set canopy.enable_repartition_joins to on to enable repartitioning
-
-解决方案参考 https://www.modb.pro/db/615978
-
-### 14. ERROR: cannot pushdown the subquery DETAIL: There exist a reference table
-
-解决方案参考 https://www.modb.pro/db/616422
-
-### 15. ERROR: modifying the partition value of rows is not allowed
+### 13. ERROR: modifying the partition value of rows is not allowed
 
 解决方案参考 https://www.modb.pro/db/616706
 
-### 16. ERROR: direct joins between distributed and local tables are not supported
+### 14. ERROR: direct joins between distributed and local tables are not supported
 
 解决方案参考 https://www.modb.pro/db/615781
             https://www.modb.pro/db/616803
