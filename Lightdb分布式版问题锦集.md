@@ -124,6 +124,5 @@ lt_ctl -D /data/lightdb_data reload即可，不用重启实例
 
 ### 14. ERROR: direct joins between distributed and local tables are not supported
 
-解决方案参考 https://www.modb.pro/db/615781
-            https://www.modb.pro/db/616803
+解决方案参考 https://www.modb.pro/db/616803
 
